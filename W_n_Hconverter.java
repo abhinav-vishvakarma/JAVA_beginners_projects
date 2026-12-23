@@ -116,7 +116,10 @@ public class W_n_Hconverter {
         }
 
         System.out.println("thank you using our codeeeee.. by byy");
+        scanner.close();
+
      }
+        
 
 
 
