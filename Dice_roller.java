@@ -24,7 +24,6 @@ public class Dice_roller {
         else{
             System.out.println("Invalid number of dice");
         }
-        scanner.close();
 
     }
     static void printdie(int Roll){
@@ -80,7 +79,6 @@ public class Dice_roller {
          case 6 -> System.out.println(die6); 
          default->System.out.println("invalid roll");
         }
-        
         
          
     }

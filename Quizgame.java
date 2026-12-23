@@ -69,7 +69,6 @@ public class Quizgame{
         }
         System.out.println("***THANK U FOR PLAYING***");
         
-        scanner.close();
 
 
     }

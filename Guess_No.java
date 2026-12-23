@@ -76,8 +76,5 @@ public class Guess_No {
         } else {
             System.out.println("your min is greater than max");
         }
-        scanner.close();
-
     }
-
 }

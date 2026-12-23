@@ -32,8 +32,5 @@ public class Mad_Libs{
         System.out.println("Everyone around started laughing, but "+name+" was completely "+noun2+". Without wasting another second, "+name+" decided to "+verb+" as fast as possible");
         System.out.println("Just when things couldn't get any stranger, a mysterious person appeared and handed "+ name + " a "+noun+" . The person whispered, \"You are the only one who can save the world!\"");
         System.out.println("And that's how "+name+" went from having an ordinary Monday to becoming the most unexpected hero in history!");
-
-        scanner.close();
-
     }
 }
